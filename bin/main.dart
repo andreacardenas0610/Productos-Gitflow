@@ -78,7 +78,9 @@ void agregarProducto(List<Map<String, dynamic>> catalogo) {
     }
   }
 
+
   // Crear mapa del producto y agregar a la lista
+
   Map<String, dynamic> nuevoProducto = {
     'nombre': nombre,
     'precio': precio,
