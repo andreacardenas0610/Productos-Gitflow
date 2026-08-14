@@ -13,6 +13,7 @@ void main() {
     print('3. Actualizar producto');
     print('4. Eliminar producto');
     print('5. Salir');
+    print('------------------------------------');
     stdout.write('Seleccione una opción (1-5): ');
 
     String? opcionInput = stdin.readLineSync();
