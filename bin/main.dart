@@ -42,7 +42,6 @@ void main() {
 }
 
 // FUNCIONES DEL SISTEMA CRUD
-
 /// 1. AGREGAR PRODUCTO
 void agregarProducto(List<Map<String, dynamic>> catalogo) {
   print('\n--- Agregar Nuevo Producto ---');
