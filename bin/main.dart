@@ -115,6 +115,8 @@ void listarProductos(List<Map<String, dynamic>> catalogo) {
 }
 
 /// 3. ACTUALIZAR PRODUCTO
+
+
 void actualizarProducto(List<Map<String, dynamic>> catalogo) {
   print('\n--- Actualizar Producto ---');
 
