@@ -175,8 +175,8 @@ void actualizarProducto(List<Map<String, dynamic>> catalogo) {
 
   print('\n[éxito] Producto actualizado correctamente.');
 }
-
 /// 4. ELIMINAR PRODUCTO
+
 void eliminarProducto(List<Map<String, dynamic>> catalogo) {
   print('\n--- Eliminar Producto ---');
 
